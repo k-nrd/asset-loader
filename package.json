@@ -1,0 +1,6 @@
+{
+  "name": "@k-nrd/asset-loader",
+  "version": "0.1.0",
+  "type": "module",
+  "exports": "./src/asset-loader.ts"
+}
